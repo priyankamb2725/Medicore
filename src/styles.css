@@ -74,3 +74,88 @@ input:focus, textarea:focus, select:focus { outline: 2px solid #13a96a55; border
   .page-heading { font-size: 24px; }
   .page-intro { font-size: 14px; }
 }
+
+
+
+/* Smooth page loading */
+body {
+  animation: pageFade 0.8s ease-in-out;
+}
+
+@keyframes pageFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* MediCore logo animation */
+.logo {
+  transition: transform 0.4s ease;
+}
+
+.logo:hover {
+  transform: scale(1.12) rotate(-5deg);
+}
+
+/* Service card animations */
+.service-card,
+.content-card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.service-card:hover,
+.content-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Navigation animations */
+.navbar a {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar a:hover {
+  transform: translateY(-3px);
+  color: #13f57d;
+}
+
+/* Button animations */
+button {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(19, 245, 125, 0.25);
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+/* Floating healthcare icons */
+.service-icon {
+  animation: floatIcon 3s ease-in-out infinite;
+}
+
+@keyframes floatIcon {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
