@@ -1,0 +1,6 @@
+
+<img
+  src="/logo.png"
+  alt="MediCore Logo"
+  className="logo"
+/>
