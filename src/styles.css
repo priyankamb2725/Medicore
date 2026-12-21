@@ -239,7 +239,7 @@ nav {
 }
 .navbar a {
   padding: 8px 5px;
-  color: var(--blue);
+  
   font-size: .93rem;
   font-weight: 600;
   text-decoration: none;
