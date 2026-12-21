@@ -23,7 +23,7 @@ a { color: inherit; }
   display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 4px;
 }
 .navbar a { display: block; color: white; text-decoration: none; padding: 14px 11px; font-size: 14px; border-radius: 7px; }
-
+.navbar a:hover, .navbar a.active { background: #13a96a; }
 .navbar i { margin-right: 5px; }
 .hero { text-align: center; padding: 64px 8%; background: linear-gradient(135deg, #e8fff2, #fff7f5); }
 .hero h2 { max-width: 900px; margin: 10px auto 18px; font-size: clamp(25px, 4vw, 42px); line-height: 1.2; color: #18364a; }
@@ -220,7 +220,7 @@ nav {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(245, 255, 245, .96);
+ 
   border-top: 1px solid rgba(255,255,255,.8);
   border-bottom: 1px solid var(--border);
   backdrop-filter: blur(10px);
