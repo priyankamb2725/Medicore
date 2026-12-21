@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #17243b;
+  background: #f5fbf8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+a { color: inherit; }
+.site-header {
+  display: flex; align-items: center; justify-content: center; gap: 16px;
+  padding: 18px 24px; background: #e9fff3; text-align: left;
+}
+.logo { width: 66px; height: 66px; object-fit: contain; }
+.site-header h1 { margin: 0; color: #15243b; font-size: clamp(22px, 3vw, 32px); }
+.site-header p { margin: 4px 0 0; color: #526174; }
+.main-nav { background: #102b3f; }
+.navbar {
+  max-width: 1250px; margin: auto; padding: 0 14px; list-style: none;
+  display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 4px;
+}
+.navbar a { display: block; color: white; text-decoration: none; padding: 14px 11px; font-size: 14px; border-radius: 7px; }
+.navbar a:hover, .navbar a.active { background: #13a96a; }
+.navbar i { margin-right: 5px; }
+.hero { text-align: center; padding: 64px 8%; background: linear-gradient(135deg, #e8fff2, #fff7f5); }
+.hero h2 { max-width: 900px; margin: 10px auto 18px; font-size: clamp(25px, 4vw, 42px); line-height: 1.2; color: #18364a; }
+.hero p:not(.eyebrow) { max-width: 850px; margin: 0 auto 22px; line-height: 1.7; color: #526174; }
+.eyebrow { color: #e85d5d; font-weight: 800; letter-spacing: 2px; font-size: 12px; }
+.page-wrap { width: min(100% - 36px, 1100px); margin: 28px auto; }
+.content-card { background: white; border-radius: 16px; padding: clamp(20px, 4vw, 34px); box-shadow: 0 8px 28px #17334a12; border-left: 5px solid #e85d5d; margin: 24px auto; }
+.content-card h2 { margin-top: 0; text-align: center; color: #18364a; }
+.content-card h3 { color: #e85d5d; }
+.text-section { margin: 22px 0; }
+.text-section p, .content-card p { line-height: 1.7; }
+.page-heading, .page-intro { text-align: center; padding: 0 18px; }
+.page-heading { margin: 32px 0 10px; color: #18364a; }
+.page-intro { color: #526174; line-height: 1.6; }
+.services-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.service-card { padding: 24px 18px; text-align: center; background: #effbf5; border: 1px solid #d9f2e5; border-radius: 14px; }
+.service-icon { display: block; margin: 0 auto 16px; font-size: 38px; color: #e85d5d; }
+.service-card p { color: #526174; line-height: 1.6; }
+.button { display: inline-block; border: 0; border-radius: 8px; background: #13a96a; color: white; padding: 12px 18px; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+.button:hover { background: #0d8553; }
+.quick-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.quick-links a { padding: 15px; background: #effbf5; border-radius: 9px; text-decoration: none; text-align: center; }
+.form { display: grid; gap: 15px; max-width: 620px; margin: auto; }
+.form label { display: grid; gap: 7px; font-weight: 600; }
+input, textarea, select { width: 100%; padding: 12px; border: 1px solid #cbd5df; border-radius: 8px; font: inherit; }
+input:focus, textarea:focus, select:focus { outline: 2px solid #13a96a55; border-color: #13a96a; }
+.faq-item { padding: 16px 4px; border-bottom: 1px solid #e5eaf0; }
+.faq-item summary { cursor: pointer; font-weight: 600; color: #18364a; }
+.site-footer { margin-top: 40px; padding: 20px; text-align: center; color: white; background: #102b3f; }
+.site-footer p { margin: 0; }
+
+@media (max-width: 1023px) {
+  .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .quick-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .navbar a { padding: 12px 9px; }
+}
+@media (max-width: 767px) {
+  .site-header { flex-direction: column; text-align: center; gap: 8px; padding: 16px; }
+  .logo { width: 54px; height: 54px; }
+  .navbar { flex-direction: column; align-items: stretch; padding: 8px 12px; }
+  .navbar li, .navbar a { width: 100%; text-align: center; }
+  .navbar a { padding: 11px; }
+  .hero { padding: 42px 20px; }
+  .services-grid, .quick-links { grid-template-columns: 1fr; }
+  .page-wrap { width: calc(100% - 24px); margin: 16px auto; }
+  .content-card { padding: 18px; margin: 16px auto; }
+  .button { width: 100%; text-align: center; }
+  .page-heading { font-size: 24px; }
+  .page-intro { font-size: 14px; }
+}
